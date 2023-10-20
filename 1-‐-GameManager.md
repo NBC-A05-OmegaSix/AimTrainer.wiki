@@ -1,5 +1,8 @@
 # 📌 GameManager
 
+## 🎇 Managed by 김도현
+- Unity 게임에서 게임의 시작, 종료, 재시작 등 게임 흐름을 담당하는 역할을 합니다.
+
 ## 💻Code
 <details>
 <summary>GameManager.cs</summary>
