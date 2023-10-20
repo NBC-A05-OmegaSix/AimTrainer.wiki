@@ -1,5 +1,8 @@
 # 📌 AudioManager
 
+## 🎇 Managed by 문현우
+- Unity 게임에서 Audio를 담당하는 역할을 합니다.
+
 ## 💻Code
 <details>
 <summary>AudioManager.cs</summary>
