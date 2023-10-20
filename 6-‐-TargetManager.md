@@ -1,4 +1,6 @@
 # 📌 TargetManager
+## 🎇 Managed by 김진성, 이성권
+- 플레이어가 타격해야 할 Target의 생성과 소멸을 담당합니다.
 
 ## 💻Code
 <details>
