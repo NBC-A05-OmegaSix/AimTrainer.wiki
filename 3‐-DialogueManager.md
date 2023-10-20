@@ -1,5 +1,9 @@
 # 📌 DialogueManager
 
+## 🎇 Managed by 문현우
+- 게임의 인트로, 튜토리얼 씬에서 플레이어와의 대화 창을 관리합니다.
+
+
 ## 💻Code
 <details>
 <summary>DialogueManager.cs</summary>
