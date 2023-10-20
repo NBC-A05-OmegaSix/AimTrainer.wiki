@@ -1,4 +1,6 @@
 # 📌 GunManager
+## 🎇 Managed by 맹주한
+- FPS 게임의 핵심인 Gun의 작동을 담당합니다.
 
 ## 💻Code
 <details>
