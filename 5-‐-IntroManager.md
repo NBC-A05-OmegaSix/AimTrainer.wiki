@@ -1,4 +1,6 @@
 # 📌 IntroManager
+## 🎇 Managed by 문현우
+- 게임 인트로 화면의 동작을 담당합니다.
 
 ## 💻Code
 <details>
